@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Wake Video Maker",
+  "short_name": "Video Maker",
+  "description": "Wakes the Codespace that runs the Video Maker and opens it.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f2",
+  "theme_color": "#0f6b5c",
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
